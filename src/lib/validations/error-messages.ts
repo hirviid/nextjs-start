@@ -38,15 +38,15 @@ export function setupZodErrorMessages() {
 export function formatValidationError(error: z.ZodError): Record<string, string> {
   const formattedErrors: Record<string, string> = {};
 
-  (error as any).errors?.forEach((issue: any) => {
+  for (const issue of (error as any).errors || []) {
     const path = issue.path?.join?.(".");
     if (path) {
       formattedErrors[path] = issue.message;
     } else {
       // Root level error
-      formattedErrors["_root"] = issue.message;
+      formattedErrors._root = issue.message;
     }
-  });
+  }
 
   return formattedErrors;
 }

@@ -42,7 +42,7 @@ export function FormDatePicker({
 
     const dateObj = date instanceof Date ? date : new Date(date);
 
-    if (isNaN(dateObj.getTime())) return "";
+    if (Number.isNaN(dateObj.getTime())) return "";
 
     switch (dateType) {
       case "date":
@@ -60,7 +60,7 @@ export function FormDatePicker({
   const parseInputValue = (value: string): Date | null => {
     if (!value) return null;
     const date = new Date(value);
-    return isNaN(date.getTime()) ? null : date;
+    return Number.isNaN(date.getTime()) ? null : date;
   };
 
   return (

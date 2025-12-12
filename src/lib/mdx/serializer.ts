@@ -23,7 +23,7 @@ export function parseMDXContent(rawContent: string): MDXContent {
   const frontmatter: Record<string, any> = {};
   let content = rawContent;
 
-  if (match && match[1] && match[2]) {
+  if (match?.[1] && match[2]) {
     try {
       // Simple YAML-like parsing for frontmatter
       const frontmatterText = match[1];

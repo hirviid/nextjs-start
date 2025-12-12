@@ -150,14 +150,14 @@ export default function MDXEditorPage() {
         )}
 
         {/* Validation Messages */}
-        {validationResult?.errors.map((error, index) => (
-          <Alert key={`error-${index}`} severity="error" sx={{ mb: 1 }}>
+        {validationResult?.errors.map((error) => (
+          <Alert key={`error-${error}`} severity="error" sx={{ mb: 1 }}>
             {error}
           </Alert>
         ))}
 
-        {validationResult?.warnings.map((warning, index) => (
-          <Alert key={`warning-${index}`} severity="warning" sx={{ mb: 1 }}>
+        {validationResult?.warnings.map((warning) => (
+          <Alert key={`warning-${warning}`} severity="warning" sx={{ mb: 1 }}>
             {warning}
           </Alert>
         ))}
