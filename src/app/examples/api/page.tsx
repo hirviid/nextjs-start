@@ -181,7 +181,7 @@ export default function ApiExamplePage() {
                 </Alert>
               )}
 
-              {example.data && typeof example.data === 'object' && (
+              {example.data && typeof example.data === "object" ? (
                 <Box>
                   <Typography variant="caption" color="text.secondary">
                     Response:
@@ -200,7 +200,7 @@ export default function ApiExamplePage() {
                     <pre>{JSON.stringify(example.data as Record<string, unknown>, null, 2)}</pre>
                   </Box>
                 </Box>
-              )}
+              ) : null}
             </CardContent>
           </Card>
         ))}
