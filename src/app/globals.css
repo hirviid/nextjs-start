@@ -1,0 +1,16 @@
+/* Global styles for Next.js app with MUI */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/* MUI will handle the rest of the styling through the theme provider */

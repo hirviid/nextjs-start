@@ -181,7 +181,7 @@ export default function ApiExamplePage() {
                 </Alert>
               )}
 
-              {example.data && (
+              {example.data && typeof example.data === 'object' && (
                 <Box>
                   <Typography variant="caption" color="text.secondary">
                     Response:
